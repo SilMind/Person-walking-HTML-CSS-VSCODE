@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #020617;
+}
+
+.scene {
+  width: 600px;
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 4px solid #22d3ee;
+}
+@keyframes walk {
+  0% { left: -80px; }
+  100% { left: 600px; }
+}
+.character {
+  position: absolute;
+  bottom: 0;
+  left: -80px;
+  width: 60px;
+  height: 140px;
+  animation: walk 3s linear infinite;
+}
+
+.head {
+  width: 40px;
+  height: 40px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.body {
+  width: 8px;
+  height: 50px;
+  background: #e5e7eb;
+  margin: 0 auto;
+}
+
+.arm {
+  width: 6px;
+  height: 45px;
+  background: #94a3b8;
+  position: absolute;
+  top: 50px;
+  transform-origin: top;
+}
+
+.arm.left {
+  left: 20px;
+  animation: armLeft 0.5s infinite ease-in-out;
+}
+
+.arm.right {
+  right: 20px;
+  animation: armRight 0.5s infinite ease-in-out;
+}
+
+.leg {
+  width: 6px;
+  height: 55px;
+  background: #94a3b8;
+  position: absolute;
+  bottom: 0;
+  transform-origin: top;
+}
+
+.leg.left {
+  left: 22px;
+  animation: legLeft 0.5s infinite ease-in-out;
+}
+
+.leg.right {
+  right: 22px;
+  animation: legRight 0.5s infinite ease-in-out;
+}
+
+
+
+@keyframes legLeft {
+  0% { transform: rotate(25deg); }
+  50% { transform: rotate(-25deg); }
+  100% { transform: rotate(25deg); }
+}
+
+@keyframes legRight {
+  0% { transform: rotate(-25deg); }
+  50% { transform: rotate(25deg); }
+  100% { transform: rotate(-25deg); }
+}
+
+@keyframes armLeft {
+  0% { transform: rotate(-20deg); }
+  50% { transform: rotate(20deg); }
+  100% { transform: rotate(-20deg); }
+}
+
+@keyframes armRight {
+  0% { transform: rotate(20deg); }
+  50% { transform: rotate(-20deg); }
+  100% { transform: rotate(20deg); }
+}
+.tree {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.tree .trunk {
+  width: 10px;
+  height: 40px;
+  background: #8b5a2b;
+  border-radius: 2px;
+}
+
+.tree .leaves {
+  width: 50px;
+  height: 50px;
+  background: #16a34a;
+  border-radius: 50%;
+  margin-bottom: 0;
+}
+
+.tree1 {
+  left: 100px;
+}
+
+.tree2 {
+  left: 400px;
+}
